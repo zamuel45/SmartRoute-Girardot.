@@ -80,7 +80,7 @@ def _construir_rutas() -> dict:
 def _construir_buses(rutas: dict) -> dict:
 
     buses = {}
-    placas = ["GIR-001", "GIR-002", "GIR-003", "GIR-004", "GIR-005"]
+    placas = ["GIR-001", "GIR-002", "GIR-003", "GIR-004", "GIR-005","GIR-006"]
     idx = 0
     for id_ruta, ruta in rutas.items():
         for _ in range(2):  
