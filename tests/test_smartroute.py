@@ -207,7 +207,7 @@ def test_admin_por_defecto():
     print("OK test_admin_por_defecto")
 
 
-# ── Ejecutar todos ────────────────────────────────────────────────────────────
+#  Ejecutar todos 
 if __name__ == "__main__":
     print("\n=== SmartRoute v3 — Tests ===\n")
     test_coordenada()
