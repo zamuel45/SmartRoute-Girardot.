@@ -126,7 +126,6 @@ def bus_card(bus, eta_txt: str = "") -> ft.Container:
     controles = [
         ft.Row([
             ft.Icon(ft.Icons.DIRECTIONS_BUS, color=ft.Colors.WHITE, size=30),
-            #ft.Text("🚌", size=30),
             ft.Text(bus.placa, size=11, weight=ft.FontWeight.BOLD,
                     color=TXT, expand=True),
             ft.Container(
