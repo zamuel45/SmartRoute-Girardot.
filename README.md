@@ -1,4 +1,4 @@
-# SmartRoute — Girardot 🚌
+# SmartRoute — Girardot 
 
 **Sistema de Optimización del Transporte Público Urbano**  
 Proyecto de Tercer Semestre · Programación Orientada a Objetos · Python 3.10
@@ -15,9 +15,11 @@ SmartRoute es una aplicación de escritorio desarrollada con Python y Flet que s
 
 | # | Funcionalidad | Descripción |
 |---|---|---|
-| F1 | **Rastreo GPS en tiempo real** | Los buses se mueven automáticamente cada 3 segundos entre las paradas de su ruta. El mapa se actualiza en vivo y también cuenta con un botón de refresco manual. |
-| F2 | **Tiempo estimado de llegada (ETA)** | Calcula la distancia real entre un bus y una parada usando la fórmula de Haversine, y estima el tiempo de llegada en minutos según la velocidad promedio urbana. |
-| F3 | **Sistema de registro e inicio de sesión** | Tres tipos de usuario con paneles distintos: Pasajero, Conductor y Administrador. Las contraseñas se almacenan cifradas con SHA-256 en SQLite. |
+| F1 | **Rutas y paradas simuladas de Girardot** | Permite construir y visualizar las rutas de los buses rutas predefinidas con coordenadas aproximadas de Girardot. Hay 3 rutas disponibles: Rápido El Carmen, Cootransgirardot y Circular Norte con sus respectivas paradas cada una. |
+| F2 | **Simulación de Rastreo GPS en tiempo real** | Los buses se mueven automáticamente de manera simulada cada 3 segundos entre las paradas de su ruta. El mapa se actualiza en vivo y también cuenta con un botón de refresco manual y con un botón para ver el mapa de Girardot en la web. |
+| F3 | **Simulación de Tiempo estimado de llegada (ETA)** | Calcula la distancia real entre un bus y una parada usando la fórmula de Haversine, y estima el tiempo de llegada en minutos según la velocidad promedio urbana. |
+| F4 | **Asignación de rutas a conductores** | El administrador puede asignar una ruta a un conductor. El administrador selecciona: un conductor y una ruta. Después le asigna una ruta. si el conductor ya tenía una ruta asignada, el sistema primero desactiva la asignación anterior. Luego crea una nueva asignación activa. Esto permite mantener un historial de cambios de ruta. |
+| F5 | **Consulta de ruta asignada** | El administrador puede consultar qué ruta tiene asignada actualmente un conductor. Esta funcionalidad se usa especialmente en el panel del conductor. Si el conductor no tiene ruta asignada, la app muestra: Sin ruta asignada. Contacta al administrador. |
 
 ---
 
@@ -52,7 +54,7 @@ Cada ruta tiene **2 buses asignados** al iniciar la aplicación (6 buses en tota
 - **Pestaña Usuarios:** lista completa de todos los usuarios registrados con opción de eliminar.
 - **Pestaña Asignar Rutas:** selecciona un conductor y le asigna una ruta activa.
 - **Pestaña Asignaciones:** visualiza qué conductor opera cada ruta en este momento.
-- **Pestaña Mapa:** mapa general en tiempo real con botón **🔄 Actualizar mapa**.
+- **Pestaña Mapa:** mapa general en tiempo real con botón **Actualizar mapa**.
 
 ---
 
@@ -198,7 +200,7 @@ Los tests cubren:
 
 ## Autores
 
-Proyecto universitario desarrollado para el curso de **Programación Orientada a Objetos — Tercer Semestre**.  
+Proyecto universitario desarrollado por Zamuel Murcia y Leonardo Sánchez para la carrera: **Ingeniería de Software — Tercer Semestre**.  
 Ciudad: Girardot, Cundinamarca, Colombia.
 
 ---
